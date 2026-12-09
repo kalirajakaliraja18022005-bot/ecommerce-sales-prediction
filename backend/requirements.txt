@@ -1,0 +1,10 @@
+﻿Django>=5.2,<5.3
+djangorestframework
+django-cors-headers
+python-dotenv
+pymysql
+cryptography
+certifi
+google-generativeai
+gunicorn
+whitenoise
