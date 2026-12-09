@@ -1,0 +1,17 @@
+# secrets
+.env
+*.env
+
+# python
+venv/
+__pycache__/
+*.pyc
+db.sqlite3
+
+# node
+node_modules/
+dist/
+
+# misc
+.ipynb_checkpoints/
+.vscode/

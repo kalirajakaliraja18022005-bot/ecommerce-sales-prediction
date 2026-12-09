@@ -1,0 +1,457 @@
+order_id,order_date,status,total_amount,customer_id,customer_name,city,quantity,item_price,product_name,category_name,order_month,revenue
+505,2026-07-26 05:51:44.053460,Delivered,128555.18,185,Amy Brown,Floydchester,3,38803.23,"Armstrong, Patterson and Thomas Smartphone",Electronics,2026-07,116409.69
+574,2026-03-15 05:51:47.471611,Delivered,79164.81,208,Jacob Conner,New Davidfurt,2,38803.23,"Armstrong, Patterson and Thomas Smartphone",Electronics,2026-03,77606.46
+582,2025-11-04 05:51:47.816328,Cancelled,126980.5,212,Larry Buck,West Mckenzie,3,38803.23,"Armstrong, Patterson and Thomas Smartphone",Electronics,2025-11,116409.69
+625,2025-10-04 05:51:50.117124,Shipped,91534.87,227,Ian Saunders,New Davidbury,2,38803.23,"Armstrong, Patterson and Thomas Smartphone",Electronics,2025-10,77606.46
+632,2026-08-11 05:51:50.397778,Delivered,42189.7,228,Douglas Forbes Jr.,Barryberg,1,38803.23,"Armstrong, Patterson and Thomas Smartphone",Electronics,2026-08,38803.23
+513,2026-06-26 05:51:44.580659,Pending,231017.38,188,Jeremy Taylor,Summerport,1,43091.4,Booth Group Smartphone,Electronics,2026-06,43091.4
+516,2025-12-18 05:51:44.733235,Delivered,131421.38,189,Larry Lee,North Dawnside,3,43091.4,Booth Group Smartphone,Electronics,2025-12,129274.20000000001
+571,2026-07-12 05:51:47.318020,Cancelled,131945.77,207,Edwin Hoffman,West Charleshaven,3,43091.4,Booth Group Smartphone,Electronics,2026-07,129274.20000000001
+612,2026-04-16 05:51:49.468898,Delivered,132377.13,220,Natalie Thompson,New Ericborough,3,43091.4,Booth Group Smartphone,Electronics,2026-04,129274.20000000001
+613,2025-10-04 05:51:49.532169,Delivered,313195.65,220,Natalie Thompson,New Ericborough,3,43091.4,Booth Group Smartphone,Electronics,2025-10,129274.20000000001
+679,2026-09-05 09:27:34.501935,Pending,43091.4,242,Kaliraja ,Tenkasi,1,43091.4,Booth Group Smartphone,Electronics,2026-09,43091.4
+497,2026-07-22 05:51:43.561658,Delivered,177843.64,183,Shane Calderon,Patriciafort,2,13858.74,Humphrey-Mitchell Smartphone,Electronics,2026-07,27717.48
+503,2025-10-22 05:51:43.934483,Delivered,27724.81,184,Gerald George,Richton,1,13858.74,Humphrey-Mitchell Smartphone,Electronics,2025-10,13858.74
+547,2025-12-24 05:51:46.180225,Cancelled,41576.22,201,Ryan Russell,South Gina,3,13858.74,Humphrey-Mitchell Smartphone,Electronics,2025-12,41576.22
+572,2025-09-28 05:51:47.364502,Pending,192566.62,207,Edwin Hoffman,West Charleshaven,2,13858.74,Humphrey-Mitchell Smartphone,Electronics,2025-09,27717.48
+585,2026-02-14 05:51:47.996593,Pending,13858.74,212,Larry Buck,West Mckenzie,1,13858.74,Humphrey-Mitchell Smartphone,Electronics,2026-02,13858.74
+661,2026-08-21 05:51:51.701697,Pending,128698.14,237,Tina Frost,Fletcherland,3,13858.74,Humphrey-Mitchell Smartphone,Electronics,2026-08,41576.22
+668,2026-04-23 05:51:51.988976,Shipped,27717.48,238,Michelle Johnson,Reedborough,2,13858.74,Humphrey-Mitchell Smartphone,Electronics,2026-04,27717.48
+543,2026-02-09 05:51:45.958509,Cancelled,130645.41,199,Lee Coleman,Wardview,3,19571.17,Williams-Blake Smartphone,Electronics,2026-02,58713.509999999995
+564,2026-05-15 05:51:46.978671,Pending,52286.16,204,Rachel Johnson,East Haroldfort,2,19571.17,Williams-Blake Smartphone,Electronics,2026-05,39142.34
+635,2026-05-13 05:51:50.521247,Delivered,19941.13,229,Luis Buchanan,Tammyfort,1,19571.17,Williams-Blake Smartphone,Electronics,2026-05,19571.17
+509,2026-07-06 05:51:44.278541,Delivered,46798.72,186,Isaac Moon,South Shellyville,1,36872.07,"Turner, Olsen and Martin Smartphone",Electronics,2026-07,36872.07
+510,2026-06-29 05:51:44.358195,Delivered,119740.53,187,Amanda Garcia,North Jamesmouth,3,36872.07,"Turner, Olsen and Martin Smartphone",Electronics,2026-06,110616.20999999999
+521,2026-08-18 05:51:44.953834,Delivered,42424.25,192,Jerry Conner,Martinside,1,36872.07,"Turner, Olsen and Martin Smartphone",Electronics,2026-08,36872.07
+531,2026-05-14 05:51:45.384281,Cancelled,36872.07,196,Deborah White,Rachelburgh,1,36872.07,"Turner, Olsen and Martin Smartphone",Electronics,2026-05,36872.07
+587,2026-07-27 05:51:48.094438,Pending,110616.21,212,Larry Buck,West Mckenzie,3,36872.07,"Turner, Olsen and Martin Smartphone",Electronics,2026-07,110616.20999999999
+589,2025-12-10 05:51:48.167290,Shipped,76660.98,212,Larry Buck,West Mckenzie,1,36872.07,"Turner, Olsen and Martin Smartphone",Electronics,2025-12,36872.07
+598,2025-12-23 05:51:48.682078,Pending,111542.8,214,Tanya Edwards,East Reneeville,3,36872.07,"Turner, Olsen and Martin Smartphone",Electronics,2025-12,110616.20999999999
+621,2026-07-31 05:51:49.926669,Pending,38951.29,225,Charlotte Ward,Port Richard,1,36872.07,"Turner, Olsen and Martin Smartphone",Electronics,2026-07,36872.07
+661,2026-08-21 05:51:51.701697,Pending,128698.14,237,Tina Frost,Fletcherland,2,36872.07,"Turner, Olsen and Martin Smartphone",Electronics,2026-08,73744.14
+523,2026-04-27 05:51:45.051268,Delivered,11588.0,193,Christopher Mcbride,New Johnathan,3,2185.27,"Taylor, Baker and Evans Headphones",Electronics,2026-04,6555.8099999999995
+536,2026-08-15 05:51:45.608301,Delivered,8347.43,197,Kurt Bates,Taylorbury,1,2185.27,"Taylor, Baker and Evans Headphones",Electronics,2026-08,2185.27
+578,2025-12-02 05:51:47.645368,Cancelled,14209.08,212,Larry Buck,West Mckenzie,1,2185.27,"Taylor, Baker and Evans Headphones",Electronics,2025-12,2185.27
+591,2025-11-06 05:51:48.269989,Delivered,17450.73,213,Carla James,Aguilartown,1,2185.27,"Taylor, Baker and Evans Headphones",Electronics,2025-11,2185.27
+597,2026-02-24 05:51:48.635876,Delivered,2185.27,213,Carla James,Aguilartown,1,2185.27,"Taylor, Baker and Evans Headphones",Electronics,2026-02,2185.27
+602,2026-06-01 05:51:48.920740,Shipped,7583.43,216,David Hicks,New Brianberg,2,2185.27,"Taylor, Baker and Evans Headphones",Electronics,2026-06,4370.54
+675,2026-08-04 05:51:52.339066,Pending,7787.28,240,Jeffrey King,Meganbury,2,2185.27,"Taylor, Baker and Evans Headphones",Electronics,2026-08,4370.54
+680,2026-09-05 09:34:14.361655,Pending,2185.27,242,Kaliraja ,Tenkasi,1,2185.27,"Taylor, Baker and Evans Headphones",Electronics,2026-09,2185.27
+560,2026-03-16 05:51:46.772183,Cancelled,8588.32,203,Jordan White MD,Shannonfort,2,1762.42,Brown PLC Headphones,Electronics,2026-03,3524.84
+624,2026-04-04 05:51:50.054170,Delivered,20945.77,226,Rhonda Day,New Brianburgh,1,1762.42,Brown PLC Headphones,Electronics,2026-04,1762.42
+650,2026-08-24 05:51:51.176577,Delivered,13842.38,234,Heather Rodriguez,New Jennifertown,3,1762.42,Brown PLC Headphones,Electronics,2026-08,5287.26
+651,2026-06-04 05:51:51.228953,Delivered,13587.24,235,Sarah Morrow,Warrenview,3,1762.42,Brown PLC Headphones,Electronics,2026-06,5287.26
+661,2026-08-21 05:51:51.701697,Pending,128698.14,237,Tina Frost,Fletcherland,1,1762.42,Brown PLC Headphones,Electronics,2026-08,1762.42
+496,2026-02-08 05:51:43.505370,Delivered,18321.36,182,Anthony Barnes,Garciafurt,3,3909.86,"Wilson, Cummings and Leon Headphones",Electronics,2026-02,11729.58
+559,2026-05-26 05:51:46.743519,Pending,7819.72,203,Jordan White MD,Shannonfort,2,3909.86,"Wilson, Cummings and Leon Headphones",Electronics,2026-05,7819.72
+581,2026-04-13 05:51:47.785144,Pending,11729.58,212,Larry Buck,West Mckenzie,3,3909.86,"Wilson, Cummings and Leon Headphones",Electronics,2026-04,11729.58
+584,2026-05-27 05:51:47.936934,Delivered,83443.44,212,Larry Buck,West Mckenzie,2,3909.86,"Wilson, Cummings and Leon Headphones",Electronics,2026-05,7819.72
+588,2026-03-08 05:51:48.120227,Cancelled,11729.58,212,Larry Buck,West Mckenzie,3,3909.86,"Wilson, Cummings and Leon Headphones",Electronics,2026-03,11729.58
+617,2026-05-09 05:51:49.749037,Delivered,154036.02,222,Wesley Perry,North Gabrielle,1,3909.86,"Wilson, Cummings and Leon Headphones",Electronics,2026-05,3909.86
+626,2025-11-14 05:51:50.169081,Pending,7819.72,228,Douglas Forbes Jr.,Barryberg,2,3909.86,"Wilson, Cummings and Leon Headphones",Electronics,2025-11,7819.72
+627,2026-06-24 05:51:50.198074,Delivered,7819.72,228,Douglas Forbes Jr.,Barryberg,2,3909.86,"Wilson, Cummings and Leon Headphones",Electronics,2026-06,7819.72
+646,2026-08-29 05:51:51.002003,Delivered,17221.09,233,Jeffrey Anderson,North Rebeccaside,1,3909.86,"Wilson, Cummings and Leon Headphones",Electronics,2026-08,3909.86
+651,2026-06-04 05:51:51.228953,Delivered,13587.24,235,Sarah Morrow,Warrenview,1,3909.86,"Wilson, Cummings and Leon Headphones",Electronics,2026-06,3909.86
+659,2026-05-21 05:51:51.606192,Shipped,25524.25,237,Tina Frost,Fletcherland,3,3909.86,"Wilson, Cummings and Leon Headphones",Electronics,2026-05,11729.58
+544,2026-04-29 05:51:46.025311,Cancelled,26380.19,200,Jeffrey Griffin,Gomezland,3,3043.94,Lynn LLC Headphones,Electronics,2026-04,9131.82
+557,2026-04-14 05:51:46.666625,Delivered,5123.16,201,Ryan Russell,South Gina,1,3043.94,Lynn LLC Headphones,Electronics,2026-04,3043.94
+558,2025-10-02 05:51:46.707287,Delivered,3043.94,202,Shelby Sandoval,South Blakechester,1,3043.94,Lynn LLC Headphones,Electronics,2025-10,3043.94
+561,2025-10-03 05:51:46.827188,Pending,23881.83,203,Jordan White MD,Shannonfort,1,3043.94,Lynn LLC Headphones,Electronics,2025-10,3043.94
+578,2025-12-02 05:51:47.645368,Cancelled,14209.08,212,Larry Buck,West Mckenzie,3,3043.94,Lynn LLC Headphones,Electronics,2025-12,9131.82
+601,2026-01-13 05:51:48.831534,Shipped,47397.78,215,Amy Pennington,Angelicaborough,3,3043.94,Lynn LLC Headphones,Electronics,2026-01,9131.82
+622,2026-02-15 05:51:49.976133,Delivered,66874.95,226,Rhonda Day,New Brianburgh,1,3043.94,Lynn LLC Headphones,Electronics,2026-02,3043.94
+660,2025-11-22 05:51:51.665581,Shipped,10327.34,237,Tina Frost,Fletcherland,3,3043.94,Lynn LLC Headphones,Electronics,2025-11,9131.82
+669,2026-07-15 05:51:52.021842,Shipped,22390.99,238,Michelle Johnson,Reedborough,1,3043.94,Lynn LLC Headphones,Electronics,2026-07,3043.94
+522,2025-12-13 05:51:44.994036,Cancelled,19380.3,193,Christopher Mcbride,New Johnathan,3,3186.79,Watson-Schmidt Headphones,Electronics,2025-12,9560.369999999999
+529,2026-07-10 05:51:45.291547,Shipped,16094.15,194,Phyllis Dixon,East Virginia,2,3186.79,Watson-Schmidt Headphones,Electronics,2026-07,6373.58
+546,2026-06-25 05:51:46.118280,Pending,9282.54,201,Ryan Russell,South Gina,2,3186.79,Watson-Schmidt Headphones,Electronics,2026-06,6373.58
+556,2025-09-25 05:51:46.610356,Pending,16025.16,201,Ryan Russell,South Gina,1,3186.79,Watson-Schmidt Headphones,Electronics,2025-09,3186.79
+579,2026-06-12 05:51:47.690029,Delivered,11565.06,212,Larry Buck,West Mckenzie,3,3186.79,Watson-Schmidt Headphones,Electronics,2026-06,9560.369999999999
+650,2026-08-24 05:51:51.176577,Delivered,13842.38,234,Heather Rodriguez,New Jennifertown,2,3186.79,Watson-Schmidt Headphones,Electronics,2026-08,6373.58
+542,2026-07-18 05:51:45.907725,Delivered,134635.92,199,Lee Coleman,Wardview,2,56198.2,"Casey, Blevins and Schultz Laptop",Electronics,2026-07,112396.4
+562,2025-09-30 05:51:46.878215,Delivered,137412.78,204,Rachel Johnson,East Haroldfort,2,56198.2,"Casey, Blevins and Schultz Laptop",Electronics,2025-09,112396.4
+605,2025-10-28 05:51:49.094598,Delivered,112396.4,219,Ryan Richardson,Liuport,2,56198.2,"Casey, Blevins and Schultz Laptop",Electronics,2025-10,112396.4
+622,2026-02-15 05:51:49.976133,Delivered,66874.95,226,Rhonda Day,New Brianburgh,1,56198.2,"Casey, Blevins and Schultz Laptop",Electronics,2026-02,56198.2
+623,2026-07-26 05:51:50.031471,Shipped,112396.4,226,Rhonda Day,New Brianburgh,2,56198.2,"Casey, Blevins and Schultz Laptop",Electronics,2026-07,112396.4
+518,2026-02-20 05:51:44.817681,Delivered,81516.24,190,Katherine Romero,Lake Nicole,1,81516.24,"Butler, Armstrong and Allen Laptop",Electronics,2026-02,81516.24
+555,2026-04-18 05:51:46.566839,Pending,84241.05,201,Ryan Russell,South Gina,1,81516.24,"Butler, Armstrong and Allen Laptop",Electronics,2026-04,81516.24
+570,2026-06-21 05:51:47.260079,Cancelled,176945.7,207,Edwin Hoffman,West Charleshaven,2,81516.24,"Butler, Armstrong and Allen Laptop",Electronics,2026-06,163032.48
+572,2025-09-28 05:51:47.364502,Pending,192566.62,207,Edwin Hoffman,West Charleshaven,2,81516.24,"Butler, Armstrong and Allen Laptop",Electronics,2025-09,163032.48
+610,2025-09-23 05:51:49.324775,Delivered,171324.42,220,Natalie Thompson,New Ericborough,2,81516.24,"Butler, Armstrong and Allen Laptop",Electronics,2025-09,163032.48
+513,2026-06-26 05:51:44.580659,Pending,231017.38,188,Jeremy Taylor,Summerport,3,60930.36,Kelly-Nelson Laptop,Electronics,2026-06,182791.08000000002
+533,2026-06-01 05:51:45.448903,Delivered,122341.06,196,Deborah White,Rachelburgh,2,60930.36,Kelly-Nelson Laptop,Electronics,2026-06,121860.72
+551,2026-07-06 05:51:46.368622,Pending,70096.68,201,Ryan Russell,South Gina,1,60930.36,Kelly-Nelson Laptop,Electronics,2026-07,60930.36
+608,2026-02-14 05:51:49.228994,Delivered,60930.36,220,Natalie Thompson,New Ericborough,1,60930.36,Kelly-Nelson Laptop,Electronics,2026-02,60930.36
+613,2025-10-04 05:51:49.532169,Delivered,313195.65,220,Natalie Thompson,New Ericborough,3,60930.36,Kelly-Nelson Laptop,Electronics,2025-10,182791.08000000002
+642,2026-01-13 05:51:50.822007,Pending,73895.31,231,Ryan Harris,West David,1,60930.36,Kelly-Nelson Laptop,Electronics,2026-01,60930.36
+647,2025-10-28 05:51:51.059012,Delivered,184245.44,233,Jeffrey Anderson,North Rebeccaside,3,60930.36,Kelly-Nelson Laptop,Electronics,2025-10,182791.08000000002
+497,2026-07-22 05:51:43.561658,Delivered,177843.64,183,Shane Calderon,Patriciafort,2,75063.08,"Farrell, Herman and Thompson Laptop",Electronics,2026-07,150126.16
+517,2025-09-15 05:51:44.786130,Pending,154682.62,190,Katherine Romero,Lake Nicole,2,75063.08,"Farrell, Herman and Thompson Laptop",Electronics,2025-09,150126.16
+537,2026-08-24 05:51:45.657558,Delivered,151376.57,197,Kurt Bates,Taylorbury,2,75063.08,"Farrell, Herman and Thompson Laptop",Electronics,2026-08,150126.16
+617,2026-05-09 05:51:49.749037,Delivered,154036.02,222,Wesley Perry,North Gabrielle,2,75063.08,"Farrell, Herman and Thompson Laptop",Electronics,2026-05,150126.16
+637,2025-12-16 05:51:50.603750,Pending,225189.24,230,Bridget Harris,Ebonyburgh,3,75063.08,"Farrell, Herman and Thompson Laptop",Electronics,2025-12,225189.24
+524,2025-12-02 05:51:45.094058,Pending,193887.3,193,Christopher Mcbride,New Johnathan,3,64629.1,Gutierrez-Larson Laptop,Electronics,2025-12,193887.3
+543,2026-02-09 05:51:45.958509,Cancelled,130645.41,199,Lee Coleman,Wardview,1,64629.1,Gutierrez-Larson Laptop,Electronics,2026-02,64629.1
+553,2026-08-17 05:51:46.482682,Cancelled,194781.96,201,Ryan Russell,South Gina,3,64629.1,Gutierrez-Larson Laptop,Electronics,2026-08,193887.3
+584,2026-05-27 05:51:47.936934,Delivered,83443.44,212,Larry Buck,West Mckenzie,1,64629.1,Gutierrez-Larson Laptop,Electronics,2026-05,64629.1
+600,2026-04-11 05:51:48.762092,Cancelled,228093.22,214,Tanya Edwards,East Reneeville,3,64629.1,Gutierrez-Larson Laptop,Electronics,2026-04,193887.3
+607,2025-11-21 05:51:49.165506,Delivered,146794.73,220,Natalie Thompson,New Ericborough,2,64629.1,Gutierrez-Larson Laptop,Electronics,2025-11,129258.2
+619,2026-02-05 05:51:49.841362,Delivered,134745.24,223,Chad Gibbs,East Richard,2,64629.1,Gutierrez-Larson Laptop,Electronics,2026-02,129258.2
+676,2026-04-02 05:51:52.395530,Delivered,134520.08,241,Anita Sullivan,Kevinview,2,64629.1,Gutierrez-Larson Laptop,Electronics,2026-04,129258.2
+534,2026-08-22 05:51:45.491074,Delivered,56513.5,197,Kurt Bates,Taylorbury,3,14537.76,Massey-Schneider Smartwatch,Electronics,2026-08,43613.28
+601,2026-01-13 05:51:48.831534,Shipped,47397.78,215,Amy Pennington,Angelicaborough,2,14537.76,Massey-Schneider Smartwatch,Electronics,2026-01,29075.52
+616,2025-10-31 05:51:49.707697,Delivered,16561.35,222,Wesley Perry,North Gabrielle,1,14537.76,Massey-Schneider Smartwatch,Electronics,2025-10,14537.76
+643,2026-08-14 05:51:50.864562,Delivered,44441.35,232,Bridget Pruitt,Goodmanstad,2,14537.76,Massey-Schneider Smartwatch,Electronics,2026-08,29075.52
+556,2025-09-25 05:51:46.610356,Pending,16025.16,201,Ryan Russell,South Gina,1,5238.62,Yates PLC Smartwatch,Electronics,2025-09,5238.62
+562,2025-09-30 05:51:46.878215,Delivered,137412.78,204,Rachel Johnson,East Haroldfort,3,5238.62,Yates PLC Smartwatch,Electronics,2025-09,15715.86
+593,2026-02-19 05:51:48.407104,Delivered,21936.96,213,Carla James,Aguilartown,1,5238.62,Yates PLC Smartwatch,Electronics,2026-02,5238.62
+596,2026-07-24 05:51:48.572977,Delivered,34059.73,213,Carla James,Aguilartown,3,5238.62,Yates PLC Smartwatch,Electronics,2026-07,15715.86
+599,2026-06-18 05:51:48.729788,Delivered,5238.62,214,Tanya Edwards,East Reneeville,1,5238.62,Yates PLC Smartwatch,Electronics,2026-06,5238.62
+643,2026-08-14 05:51:50.864562,Delivered,44441.35,232,Bridget Pruitt,Goodmanstad,2,5238.62,Yates PLC Smartwatch,Electronics,2026-08,10477.24
+666,2025-11-04 05:51:51.917064,Delivered,7910.19,238,Michelle Johnson,Reedborough,1,5238.62,Yates PLC Smartwatch,Electronics,2025-11,5238.62
+502,2026-01-10 05:51:43.871045,Delivered,31681.17,184,Gerald George,Richton,2,13262.97,Garcia-Estrada Smartwatch,Electronics,2026-01,26525.94
+544,2026-04-29 05:51:46.025311,Cancelled,26380.19,200,Jeffrey Griffin,Gomezland,1,13262.97,Garcia-Estrada Smartwatch,Electronics,2026-04,13262.97
+589,2025-12-10 05:51:48.167290,Shipped,76660.98,212,Larry Buck,West Mckenzie,3,13262.97,Garcia-Estrada Smartwatch,Electronics,2025-12,39788.909999999996
+671,2026-02-19 05:51:52.123793,Delivered,29305.71,240,Jeffrey King,Meganbury,2,13262.97,Garcia-Estrada Smartwatch,Electronics,2026-02,26525.94
+539,2026-08-22 05:51:45.759754,Pending,32271.79,198,Allen Harrington,South Robert,3,5807.68,Soto-Wagner Smartwatch,Electronics,2026-08,17423.04
+542,2026-07-18 05:51:45.907725,Delivered,134635.92,199,Lee Coleman,Wardview,3,5807.68,Soto-Wagner Smartwatch,Electronics,2026-07,17423.04
+561,2025-10-03 05:51:46.827188,Pending,23881.83,203,Jordan White MD,Shannonfort,3,5807.68,Soto-Wagner Smartwatch,Electronics,2025-10,17423.04
+600,2026-04-11 05:51:48.762092,Cancelled,228093.22,214,Tanya Edwards,East Reneeville,3,5807.68,Soto-Wagner Smartwatch,Electronics,2026-04,17423.04
+661,2026-08-21 05:51:51.701697,Pending,128698.14,237,Tina Frost,Fletcherland,2,5807.68,Soto-Wagner Smartwatch,Electronics,2026-08,11615.36
+503,2025-10-22 05:51:43.934483,Delivered,27724.81,184,Gerald George,Richton,2,5649.31,"Cowan, Reynolds and Owen Smartwatch",Electronics,2025-10,11298.62
+624,2026-04-04 05:51:50.054170,Delivered,20945.77,226,Rhonda Day,New Brianburgh,3,5649.31,"Cowan, Reynolds and Owen Smartwatch",Electronics,2026-04,16947.93
+662,2025-11-12 05:51:51.766419,Cancelled,8049.24,238,Michelle Johnson,Reedborough,1,5649.31,"Cowan, Reynolds and Owen Smartwatch",Electronics,2025-11,5649.31
+678,2026-06-03 05:51:52.551389,Pending,18059.99,241,Anita Sullivan,Kevinview,3,5649.31,"Cowan, Reynolds and Owen Smartwatch",Electronics,2026-06,16947.93
+496,2026-02-08 05:51:43.505370,Delivered,18321.36,182,Anthony Barnes,Garciafurt,3,1117.71,Conley PLC T-Shirt,Clothing,2026-02,3353.13
+520,2026-02-26 05:51:44.901875,Shipped,21451.74,191,Brad Coleman,Jenniferbury,3,1117.71,Conley PLC T-Shirt,Clothing,2026-02,3353.13
+523,2026-04-27 05:51:45.051268,Delivered,11588.0,193,Christopher Mcbride,New Johnathan,1,1117.71,Conley PLC T-Shirt,Clothing,2026-04,1117.71
+560,2026-03-16 05:51:46.772183,Cancelled,8588.32,203,Jordan White MD,Shannonfort,3,1117.71,Conley PLC T-Shirt,Clothing,2026-03,3353.13
+586,2025-12-29 05:51:48.038756,Shipped,10587.22,212,Larry Buck,West Mckenzie,1,1117.71,Conley PLC T-Shirt,Clothing,2025-12,1117.71
+593,2026-02-19 05:51:48.407104,Delivered,21936.96,213,Carla James,Aguilartown,2,1117.71,Conley PLC T-Shirt,Clothing,2026-02,2235.42
+606,2026-03-20 05:51:49.133342,Delivered,1430.25,219,Ryan Richardson,Liuport,1,1117.71,Conley PLC T-Shirt,Clothing,2026-03,1117.71
+609,2026-07-05 05:51:49.276795,Cancelled,4395.77,220,Natalie Thompson,New Ericborough,1,1117.71,Conley PLC T-Shirt,Clothing,2026-07,1117.71
+624,2026-04-04 05:51:50.054170,Delivered,20945.77,226,Rhonda Day,New Brianburgh,2,1117.71,Conley PLC T-Shirt,Clothing,2026-04,2235.42
+630,2026-08-26 05:51:50.320678,Pending,2934.37,228,Douglas Forbes Jr.,Barryberg,1,1117.71,Conley PLC T-Shirt,Clothing,2026-08,1117.71
+501,2026-02-09 05:51:43.833255,Cancelled,5595.36,184,Gerald George,Richton,2,519.45,"Singh, Heath and Pierce T-Shirt",Clothing,2026-02,1038.9
+574,2026-03-15 05:51:47.471611,Delivered,79164.81,208,Jacob Conner,New Davidfurt,3,519.45,"Singh, Heath and Pierce T-Shirt",Clothing,2026-03,1558.3500000000001
+628,2026-06-09 05:51:50.228958,Delivered,2454.24,228,Douglas Forbes Jr.,Barryberg,3,519.45,"Singh, Heath and Pierce T-Shirt",Clothing,2026-06,1558.3500000000001
+496,2026-02-08 05:51:43.505370,Delivered,18321.36,182,Anthony Barnes,Garciafurt,3,1079.55,Harris PLC T-Shirt,Clothing,2026-02,3238.6499999999996
+538,2026-01-25 05:51:45.709199,Delivered,9939.19,197,Kurt Bates,Taylorbury,2,1079.55,Harris PLC T-Shirt,Clothing,2026-01,2159.1
+554,2026-07-31 05:51:46.527174,Cancelled,9823.41,201,Ryan Russell,South Gina,1,1079.55,Harris PLC T-Shirt,Clothing,2026-07,1079.55
+672,2025-11-02 05:51:52.170439,Shipped,8798.57,240,Jeffrey King,Meganbury,2,1079.55,Harris PLC T-Shirt,Clothing,2025-11,2159.1
+498,2026-06-18 05:51:43.608677,Shipped,2023.59,183,Shane Calderon,Patriciafort,3,674.53,"Sparks, Silva and Williams T-Shirt",Clothing,2026-06,2023.59
+510,2026-06-29 05:51:44.358195,Delivered,119740.53,187,Amanda Garcia,North Jamesmouth,3,674.53,"Sparks, Silva and Williams T-Shirt",Clothing,2026-06,2023.59
+516,2025-12-18 05:51:44.733235,Delivered,131421.38,189,Larry Lee,North Dawnside,2,674.53,"Sparks, Silva and Williams T-Shirt",Clothing,2025-12,1349.06
+586,2025-12-29 05:51:48.038756,Shipped,10587.22,212,Larry Buck,West Mckenzie,1,674.53,"Sparks, Silva and Williams T-Shirt",Clothing,2025-12,674.53
+616,2025-10-31 05:51:49.707697,Delivered,16561.35,222,Wesley Perry,North Gabrielle,3,674.53,"Sparks, Silva and Williams T-Shirt",Clothing,2025-10,2023.59
+658,2026-06-26 05:51:51.559982,Shipped,8906.21,237,Tina Frost,Fletcherland,3,674.53,"Sparks, Silva and Williams T-Shirt",Clothing,2026-06,2023.59
+670,2026-05-31 05:51:52.075250,Delivered,18344.59,239,Andres Shah,South Justin,1,674.53,"Sparks, Silva and Williams T-Shirt",Clothing,2026-05,674.53
+675,2026-08-04 05:51:52.339066,Pending,7787.28,240,Jeffrey King,Meganbury,1,674.53,"Sparks, Silva and Williams T-Shirt",Clothing,2026-08,674.53
+519,2026-09-01 05:51:44.854134,Delivered,2708.94,190,Katherine Romero,Lake Nicole,3,598.29,Harris Inc T-Shirt,Clothing,2026-09,1794.87
+527,2026-08-20 05:51:45.216545,Pending,1196.58,194,Phyllis Dixon,East Virginia,2,598.29,Harris Inc T-Shirt,Clothing,2026-08,1196.58
+613,2025-10-04 05:51:49.532169,Delivered,313195.65,220,Natalie Thompson,New Ericborough,1,598.29,Harris Inc T-Shirt,Clothing,2025-10,598.29
+631,2026-05-04 05:51:50.366067,Delivered,1196.58,228,Douglas Forbes Jr.,Barryberg,2,598.29,Harris Inc T-Shirt,Clothing,2026-05,1196.58
+643,2026-08-14 05:51:50.864562,Delivered,44441.35,232,Bridget Pruitt,Goodmanstad,1,598.29,Harris Inc T-Shirt,Clothing,2026-08,598.29
+664,2026-03-01 05:51:51.837554,Shipped,3490.28,238,Michelle Johnson,Reedborough,1,598.29,Harris Inc T-Shirt,Clothing,2026-03,598.29
+677,2026-07-04 05:51:52.475343,Delivered,7454.05,241,Anita Sullivan,Kevinview,3,598.29,Harris Inc T-Shirt,Clothing,2026-07,1794.87
+568,2026-07-19 05:51:47.141371,Pending,9501.61,207,Edwin Hoffman,West Charleshaven,1,2891.99,Jimenez-Lamb Jeans,Clothing,2026-07,2891.99
+578,2025-12-02 05:51:47.645368,Cancelled,14209.08,212,Larry Buck,West Mckenzie,1,2891.99,Jimenez-Lamb Jeans,Clothing,2025-12,2891.99
+644,2025-09-28 05:51:50.924536,Cancelled,8675.97,232,Bridget Pruitt,Goodmanstad,3,2891.99,Jimenez-Lamb Jeans,Clothing,2025-09,8675.97
+664,2026-03-01 05:51:51.837554,Shipped,3490.28,238,Michelle Johnson,Reedborough,1,2891.99,Jimenez-Lamb Jeans,Clothing,2026-03,2891.99
+505,2026-07-26 05:51:44.053460,Delivered,128555.18,185,Amy Brown,Floydchester,3,2965.95,"Miller, Wilkins and Hahn Jeans",Clothing,2026-07,8897.849999999999
+674,2026-04-09 05:51:52.265057,Shipped,31734.3,240,Jeffrey King,Meganbury,3,2965.95,"Miller, Wilkins and Hahn Jeans",Clothing,2026-04,8897.849999999999
+525,2026-09-02 05:51:45.127387,Shipped,11580.08,193,Christopher Mcbride,New Johnathan,3,2777.98,Michael PLC Jeans,Clothing,2026-09,8333.94
+595,2026-05-20 05:51:48.519206,Delivered,10650.94,213,Carla James,Aguilartown,3,2777.98,Michael PLC Jeans,Clothing,2026-05,8333.94
+669,2026-07-15 05:51:52.021842,Shipped,22390.99,238,Michelle Johnson,Reedborough,2,2777.98,Michael PLC Jeans,Clothing,2026-07,5555.96
+548,2026-06-19 05:51:46.221524,Pending,14262.79,201,Ryan Russell,South Gina,3,2079.22,Brown and Sons Jeans,Clothing,2026-06,6237.66
+550,2026-02-23 05:51:46.324951,Delivered,6237.66,201,Ryan Russell,South Gina,3,2079.22,Brown and Sons Jeans,Clothing,2026-02,6237.66
+556,2025-09-25 05:51:46.610356,Pending,16025.16,201,Ryan Russell,South Gina,2,2079.22,Brown and Sons Jeans,Clothing,2025-09,4158.44
+557,2026-04-14 05:51:46.666625,Delivered,5123.16,201,Ryan Russell,South Gina,1,2079.22,Brown and Sons Jeans,Clothing,2026-04,2079.22
+567,2026-03-09 05:51:47.104570,Delivered,15152.54,206,Regina Martinez,Lake Henry,2,2079.22,Brown and Sons Jeans,Clothing,2026-03,4158.44
+591,2025-11-06 05:51:48.269989,Delivered,17450.73,213,Carla James,Aguilartown,2,2079.22,Brown and Sons Jeans,Clothing,2025-11,4158.44
+610,2025-09-23 05:51:49.324775,Delivered,171324.42,220,Natalie Thompson,New Ericborough,2,2079.22,Brown and Sons Jeans,Clothing,2025-09,4158.44
+621,2026-07-31 05:51:49.926669,Pending,38951.29,225,Charlotte Ward,Port Richard,1,2079.22,Brown and Sons Jeans,Clothing,2026-07,2079.22
+642,2026-01-13 05:51:50.822007,Pending,73895.31,231,Ryan Harris,West David,3,2079.22,Brown and Sons Jeans,Clothing,2026-01,6237.66
+504,2026-07-29 05:51:44.009375,Delivered,10936.66,184,Gerald George,Richton,2,2724.81,Lewis Group Jeans,Clothing,2026-07,5449.62
+508,2026-07-22 05:51:44.249072,Delivered,8174.43,186,Isaac Moon,South Shellyville,3,2724.81,Lewis Group Jeans,Clothing,2026-07,8174.43
+535,2026-01-05 05:51:45.540923,Delivered,12597.57,197,Kurt Bates,Taylorbury,1,2724.81,Lewis Group Jeans,Clothing,2026-01,2724.81
+541,2026-07-13 05:51:45.849527,Delivered,11648.63,199,Lee Coleman,Wardview,1,2724.81,Lewis Group Jeans,Clothing,2026-07,2724.81
+543,2026-02-09 05:51:45.958509,Cancelled,130645.41,199,Lee Coleman,Wardview,2,2724.81,Lewis Group Jeans,Clothing,2026-02,5449.62
+555,2026-04-18 05:51:46.566839,Pending,84241.05,201,Ryan Russell,South Gina,1,2724.81,Lewis Group Jeans,Clothing,2026-04,2724.81
+601,2026-01-13 05:51:48.831534,Shipped,47397.78,215,Amy Pennington,Angelicaborough,2,2724.81,Lewis Group Jeans,Clothing,2026-01,5449.62
+670,2026-05-31 05:51:52.075250,Delivered,18344.59,239,Andres Shah,South Justin,3,2724.81,Lewis Group Jeans,Clothing,2026-05,8174.43
+522,2025-12-13 05:51:44.994036,Cancelled,19380.3,193,Christopher Mcbride,New Johnathan,2,2410.12,Graham-Powers Jacket,Clothing,2025-12,4820.24
+528,2026-02-02 05:51:45.247927,Cancelled,5152.33,194,Phyllis Dixon,East Virginia,1,2410.12,Graham-Powers Jacket,Clothing,2026-02,2410.12
+529,2026-07-10 05:51:45.291547,Shipped,16094.15,194,Phyllis Dixon,East Virginia,3,2410.12,Graham-Powers Jacket,Clothing,2026-07,7230.36
+575,2025-09-18 05:51:47.519337,Shipped,26792.15,209,Jennifer White,East Jennifer,2,2410.12,Graham-Powers Jacket,Clothing,2025-09,4820.24
+618,2026-06-13 05:51:49.789873,Delivered,18039.56,223,Chad Gibbs,East Richard,2,2410.12,Graham-Powers Jacket,Clothing,2026-06,4820.24
+620,2026-06-08 05:51:49.877957,Shipped,18036.78,224,Tracy Powell,Granttown,2,2410.12,Graham-Powers Jacket,Clothing,2026-06,4820.24
+506,2026-08-08 05:51:44.133287,Delivered,8244.5,185,Amy Brown,Floydchester,2,3051.91,Hale-Miranda Jacket,Clothing,2026-08,6103.82
+592,2026-09-03 05:51:48.327584,Shipped,12821.53,213,Carla James,Aguilartown,2,3051.91,Hale-Miranda Jacket,Clothing,2026-09,6103.82
+604,2026-07-26 05:51:49.030051,Delivered,16989.08,218,Amy King,Halltown,3,3051.91,Hale-Miranda Jacket,Clothing,2026-07,9155.73
+562,2025-09-30 05:51:46.878215,Delivered,137412.78,204,Rachel Johnson,East Haroldfort,2,4094.23,Gordon and Sons Jacket,Clothing,2025-09,8188.46
+569,2026-07-20 05:51:47.199577,Delivered,11750.21,207,Edwin Hoffman,West Charleshaven,1,4094.23,Gordon and Sons Jacket,Clothing,2026-07,4094.23
+625,2025-10-04 05:51:50.117124,Shipped,91534.87,227,Ian Saunders,New Davidbury,1,4094.23,Gordon and Sons Jacket,Clothing,2025-10,4094.23
+499,2026-01-18 05:51:43.640825,Shipped,12898.95,183,Shane Calderon,Patriciafort,3,2914.62,Gonzales Inc Jacket,Clothing,2026-01,8743.86
+502,2026-01-10 05:51:43.871045,Delivered,31681.17,184,Gerald George,Richton,1,2914.62,Gonzales Inc Jacket,Clothing,2026-01,2914.62
+520,2026-02-26 05:51:44.901875,Shipped,21451.74,191,Brad Coleman,Jenniferbury,1,2914.62,Gonzales Inc Jacket,Clothing,2026-02,2914.62
+554,2026-07-31 05:51:46.527174,Cancelled,9823.41,201,Ryan Russell,South Gina,3,2914.62,Gonzales Inc Jacket,Clothing,2026-07,8743.86
+640,2026-08-29 05:51:50.719037,Shipped,11022.09,230,Bridget Harris,Ebonyburgh,3,2914.62,Gonzales Inc Jacket,Clothing,2026-08,8743.86
+501,2026-02-09 05:51:43.833255,Cancelled,5595.36,184,Gerald George,Richton,2,2278.23,"Jones, Savage and Boyer Jacket",Clothing,2026-02,4556.46
+510,2026-06-29 05:51:44.358195,Delivered,119740.53,187,Amanda Garcia,North Jamesmouth,3,2278.23,"Jones, Savage and Boyer Jacket",Clothing,2026-06,6834.6900000000005
+517,2025-09-15 05:51:44.786130,Pending,154682.62,190,Katherine Romero,Lake Nicole,2,2278.23,"Jones, Savage and Boyer Jacket",Clothing,2025-09,4556.46
+568,2026-07-19 05:51:47.141371,Pending,9501.61,207,Edwin Hoffman,West Charleshaven,2,2278.23,"Jones, Savage and Boyer Jacket",Clothing,2026-07,4556.46
+622,2026-02-15 05:51:49.976133,Delivered,66874.95,226,Rhonda Day,New Brianburgh,3,2278.23,"Jones, Savage and Boyer Jacket",Clothing,2026-02,6834.6900000000005
+640,2026-08-29 05:51:50.719037,Shipped,11022.09,230,Bridget Harris,Ebonyburgh,1,2278.23,"Jones, Savage and Boyer Jacket",Clothing,2026-08,2278.23
+653,2026-07-01 05:51:51.337524,Shipped,17158.62,235,Sarah Morrow,Warrenview,3,2278.23,"Jones, Savage and Boyer Jacket",Clothing,2026-07,6834.6900000000005
+656,2025-09-29 05:51:51.479375,Delivered,12365.28,236,Jacob Gonzales,East Lisa,1,2278.23,"Jones, Savage and Boyer Jacket",Clothing,2025-09,2278.23
+663,2026-09-04 05:51:51.805891,Delivered,6834.69,238,Michelle Johnson,Reedborough,3,2278.23,"Jones, Savage and Boyer Jacket",Clothing,2026-09,6834.6900000000005
+510,2026-06-29 05:51:44.358195,Delivered,119740.53,187,Amanda Garcia,North Jamesmouth,1,266.04,Mclean PLC Novel,Books,2026-06,266.04
+516,2025-12-18 05:51:44.733235,Delivered,131421.38,189,Larry Lee,North Dawnside,3,266.04,Mclean PLC Novel,Books,2025-12,798.1200000000001
+570,2026-06-21 05:51:47.260079,Cancelled,176945.7,207,Edwin Hoffman,West Charleshaven,2,266.04,Mclean PLC Novel,Books,2026-06,532.08
+580,2025-12-02 05:51:47.737650,Delivered,10854.6,212,Larry Buck,West Mckenzie,3,266.04,Mclean PLC Novel,Books,2025-12,798.1200000000001
+611,2026-06-12 05:51:49.388865,Delivered,6228.53,220,Natalie Thompson,New Ericborough,3,266.04,Mclean PLC Novel,Books,2026-06,798.1200000000001
+613,2025-10-04 05:51:49.532169,Delivered,313195.65,220,Natalie Thompson,New Ericborough,2,266.04,Mclean PLC Novel,Books,2025-10,532.08
+622,2026-02-15 05:51:49.976133,Delivered,66874.95,226,Rhonda Day,New Brianburgh,3,266.04,Mclean PLC Novel,Books,2026-02,798.1200000000001
+512,2026-06-18 05:51:44.532947,Cancelled,2562.75,188,Jeremy Taylor,Summerport,3,556.03,Johnson-Owens Novel,Books,2026-06,1668.09
+562,2025-09-30 05:51:46.878215,Delivered,137412.78,204,Rachel Johnson,East Haroldfort,2,556.03,Johnson-Owens Novel,Books,2025-09,1112.06
+611,2026-06-12 05:51:49.388865,Delivered,6228.53,220,Natalie Thompson,New Ericborough,2,556.03,Johnson-Owens Novel,Books,2026-06,1112.06
+651,2026-06-04 05:51:51.228953,Delivered,13587.24,235,Sarah Morrow,Warrenview,2,556.03,Johnson-Owens Novel,Books,2026-06,1112.06
+678,2026-06-03 05:51:52.551389,Pending,18059.99,241,Anita Sullivan,Kevinview,2,556.03,Johnson-Owens Novel,Books,2026-06,1112.06
+514,2026-01-01 05:51:44.640752,Pending,7167.6,188,Jeremy Taylor,Summerport,2,550.63,"Richardson, Wilson and Adams Novel",Books,2026-01,1101.26
+632,2026-08-11 05:51:50.397778,Delivered,42189.7,228,Douglas Forbes Jr.,Barryberg,3,550.63,"Richardson, Wilson and Adams Novel",Books,2026-08,1651.8899999999999
+636,2026-08-24 05:51:50.556223,Cancelled,1997.15,229,Luis Buchanan,Tammyfort,2,550.63,"Richardson, Wilson and Adams Novel",Books,2026-08,1101.26
+654,2025-11-23 05:51:51.372339,Delivered,4394.1,236,Jacob Gonzales,East Lisa,3,550.63,"Richardson, Wilson and Adams Novel",Books,2025-11,1651.8899999999999
+514,2026-01-01 05:51:44.640752,Pending,7167.6,188,Jeremy Taylor,Summerport,2,184.98,"Lee, Hawkins and Williams Novel",Books,2026-01,369.96
+539,2026-08-22 05:51:45.759754,Pending,32271.79,198,Allen Harrington,South Robert,1,184.98,"Lee, Hawkins and Williams Novel",Books,2026-08,184.98
+546,2026-06-25 05:51:46.118280,Pending,9282.54,201,Ryan Russell,South Gina,3,184.98,"Lee, Hawkins and Williams Novel",Books,2026-06,554.9399999999999
+548,2026-06-19 05:51:46.221524,Pending,14262.79,201,Ryan Russell,South Gina,3,184.98,"Lee, Hawkins and Williams Novel",Books,2026-06,554.9399999999999
+592,2026-09-03 05:51:48.327584,Shipped,12821.53,213,Carla James,Aguilartown,1,184.98,"Lee, Hawkins and Williams Novel",Books,2026-09,184.98
+635,2026-05-13 05:51:50.521247,Delivered,19941.13,229,Luis Buchanan,Tammyfort,2,184.98,"Lee, Hawkins and Williams Novel",Books,2026-05,369.96
+538,2026-01-25 05:51:45.709199,Delivered,9939.19,197,Kurt Bates,Taylorbury,1,427.72,Johnson-Smith Novel,Books,2026-01,427.72
+552,2025-10-27 05:51:46.432110,Delivered,2022.19,201,Ryan Russell,South Gina,1,427.72,Johnson-Smith Novel,Books,2025-10,427.72
+576,2025-10-18 05:51:47.558139,Cancelled,2995.17,210,Noah Barr,Dianeberg,1,427.72,Johnson-Smith Novel,Books,2025-10,427.72
+610,2025-09-23 05:51:49.324775,Delivered,171324.42,220,Natalie Thompson,New Ericborough,2,427.72,Johnson-Smith Novel,Books,2025-09,855.44
+662,2025-11-12 05:51:51.766419,Cancelled,8049.24,238,Michelle Johnson,Reedborough,2,427.72,Johnson-Smith Novel,Books,2025-11,855.44
+676,2026-04-02 05:51:52.395530,Delivered,134520.08,241,Anita Sullivan,Kevinview,2,427.72,Johnson-Smith Novel,Books,2026-04,855.44
+506,2026-08-08 05:51:44.133287,Delivered,8244.5,185,Amy Brown,Floydchester,1,312.54,Brown PLC Textbook,Books,2026-08,312.54
+538,2026-01-25 05:51:45.709199,Delivered,9939.19,197,Kurt Bates,Taylorbury,2,312.54,Brown PLC Textbook,Books,2026-01,625.08
+565,2026-02-02 05:51:47.032204,Pending,2648.43,205,Joshua Lyons,Johnsonbury,3,312.54,Brown PLC Textbook,Books,2026-02,937.6200000000001
+567,2026-03-09 05:51:47.104570,Delivered,15152.54,206,Regina Martinez,Lake Henry,3,312.54,Brown PLC Textbook,Books,2026-03,937.6200000000001
+606,2026-03-20 05:51:49.133342,Delivered,1430.25,219,Ryan Richardson,Liuport,1,312.54,Brown PLC Textbook,Books,2026-03,312.54
+500,2025-09-16 05:51:43.767208,Delivered,7256.19,184,Gerald George,Richton,2,514.83,Garza Inc Textbook,Books,2025-09,1029.66
+509,2026-07-06 05:51:44.278541,Delivered,46798.72,186,Isaac Moon,South Shellyville,1,514.83,Garza Inc Textbook,Books,2026-07,514.83
+522,2025-12-13 05:51:44.994036,Cancelled,19380.3,193,Christopher Mcbride,New Johnathan,1,514.83,Garza Inc Textbook,Books,2025-12,514.83
+532,2026-03-21 05:51:45.411047,Pending,514.83,196,Deborah White,Rachelburgh,1,514.83,Garza Inc Textbook,Books,2026-03,514.83
+535,2026-01-05 05:51:45.540923,Delivered,12597.57,197,Kurt Bates,Taylorbury,3,514.83,Garza Inc Textbook,Books,2026-01,1544.4900000000002
+537,2026-08-24 05:51:45.657558,Delivered,151376.57,197,Kurt Bates,Taylorbury,1,514.83,Garza Inc Textbook,Books,2026-08,514.83
+560,2026-03-16 05:51:46.772183,Cancelled,8588.32,203,Jordan White MD,Shannonfort,1,514.83,Garza Inc Textbook,Books,2026-03,514.83
+566,2026-01-26 05:51:47.074214,Pending,1029.66,205,Joshua Lyons,Johnsonbury,2,514.83,Garza Inc Textbook,Books,2026-01,1029.66
+586,2025-12-29 05:51:48.038756,Shipped,10587.22,212,Larry Buck,West Mckenzie,2,514.83,Garza Inc Textbook,Books,2025-12,1029.66
+612,2026-04-16 05:51:49.468898,Delivered,132377.13,220,Natalie Thompson,New Ericborough,3,514.83,Garza Inc Textbook,Books,2026-04,1544.4900000000002
+614,2025-10-29 05:51:49.598467,Delivered,7383.07,220,Natalie Thompson,New Ericborough,3,514.83,Garza Inc Textbook,Books,2025-10,1544.4900000000002
+662,2025-11-12 05:51:51.766419,Cancelled,8049.24,238,Michelle Johnson,Reedborough,3,514.83,Garza Inc Textbook,Books,2025-11,1544.4900000000002
+499,2026-01-18 05:51:43.640825,Shipped,12898.95,183,Shane Calderon,Patriciafort,1,1430.1,Richards PLC Textbook,Books,2026-01,1430.1
+545,2026-02-21 05:51:46.079563,Cancelled,2860.2,200,Jeffrey Griffin,Gomezland,2,1430.1,Richards PLC Textbook,Books,2026-02,2860.2
+564,2026-05-15 05:51:46.978671,Pending,52286.16,204,Rachel Johnson,East Haroldfort,1,1430.1,Richards PLC Textbook,Books,2026-05,1430.1
+584,2026-05-27 05:51:47.936934,Delivered,83443.44,212,Larry Buck,West Mckenzie,3,1430.1,Richards PLC Textbook,Books,2026-05,4290.299999999999
+592,2026-09-03 05:51:48.327584,Shipped,12821.53,213,Carla James,Aguilartown,3,1430.1,Richards PLC Textbook,Books,2026-09,4290.299999999999
+629,2025-11-27 05:51:50.270051,Pending,15827.86,228,Douglas Forbes Jr.,Barryberg,1,1430.1,Richards PLC Textbook,Books,2025-11,1430.1
+643,2026-08-14 05:51:50.864562,Delivered,44441.35,232,Bridget Pruitt,Goodmanstad,3,1430.1,Richards PLC Textbook,Books,2026-08,4290.299999999999
+674,2026-04-09 05:51:52.265057,Shipped,31734.3,240,Jeffrey King,Meganbury,2,1430.1,Richards PLC Textbook,Books,2026-04,2860.2
+565,2026-02-02 05:51:47.032204,Pending,2648.43,205,Joshua Lyons,Johnsonbury,3,570.27,Eaton-Bishop Textbook,Books,2026-02,1710.81
+641,2025-12-06 05:51:50.764274,Delivered,9383.15,230,Bridget Harris,Ebonyburgh,1,570.27,Eaton-Bishop Textbook,Books,2025-12,570.27
+655,2025-10-15 05:51:51.422803,Cancelled,14470.5,236,Jacob Gonzales,East Lisa,3,570.27,Eaton-Bishop Textbook,Books,2025-10,1710.81
+500,2025-09-16 05:51:43.767208,Delivered,7256.19,184,Gerald George,Richton,3,895.89,"Riley, Williams and Hopkins Textbook",Books,2025-09,2687.67
+525,2026-09-02 05:51:45.127387,Shipped,11580.08,193,Christopher Mcbride,New Johnathan,2,895.89,"Riley, Williams and Hopkins Textbook",Books,2026-09,1791.78
+536,2026-08-15 05:51:45.608301,Delivered,8347.43,197,Kurt Bates,Taylorbury,3,895.89,"Riley, Williams and Hopkins Textbook",Books,2026-08,2687.67
+561,2025-10-03 05:51:46.827188,Pending,23881.83,203,Jordan White MD,Shannonfort,3,895.89,"Riley, Williams and Hopkins Textbook",Books,2025-10,2687.67
+563,2026-06-29 05:51:46.937925,Cancelled,10516.63,204,Rachel Johnson,East Haroldfort,3,895.89,"Riley, Williams and Hopkins Textbook",Books,2026-06,2687.67
+602,2026-06-01 05:51:48.920740,Shipped,7583.43,216,David Hicks,New Brianberg,1,895.89,"Riley, Williams and Hopkins Textbook",Books,2026-06,895.89
+628,2026-06-09 05:51:50.228958,Delivered,2454.24,228,Douglas Forbes Jr.,Barryberg,1,895.89,"Riley, Williams and Hopkins Textbook",Books,2026-06,895.89
+636,2026-08-24 05:51:50.556223,Cancelled,1997.15,229,Luis Buchanan,Tammyfort,1,895.89,"Riley, Williams and Hopkins Textbook",Books,2026-08,895.89
+646,2026-08-29 05:51:51.002003,Delivered,17221.09,233,Jeffrey Anderson,North Rebeccaside,2,895.89,"Riley, Williams and Hopkins Textbook",Books,2026-08,1791.78
+514,2026-01-01 05:51:44.640752,Pending,7167.6,188,Jeremy Taylor,Summerport,1,3843.2,Meadows Ltd Mixer Grinder,Home & Kitchen,2026-01,3843.2
+526,2026-01-10 05:51:45.184547,Delivered,7686.4,193,Christopher Mcbride,New Johnathan,2,3843.2,Meadows Ltd Mixer Grinder,Home & Kitchen,2026-01,7686.4
+582,2025-11-04 05:51:47.816328,Cancelled,126980.5,212,Larry Buck,West Mckenzie,1,3843.2,Meadows Ltd Mixer Grinder,Home & Kitchen,2025-11,3843.2
+564,2026-05-15 05:51:46.978671,Pending,52286.16,204,Rachel Johnson,East Haroldfort,1,4406.44,"Smith, Barnes and Herman Mixer Grinder",Home & Kitchen,2026-05,4406.44
+593,2026-02-19 05:51:48.407104,Delivered,21936.96,213,Carla James,Aguilartown,1,4406.44,"Smith, Barnes and Herman Mixer Grinder",Home & Kitchen,2026-02,4406.44
+618,2026-06-13 05:51:49.789873,Delivered,18039.56,223,Chad Gibbs,East Richard,3,4406.44,"Smith, Barnes and Herman Mixer Grinder",Home & Kitchen,2026-06,13219.32
+620,2026-06-08 05:51:49.877957,Shipped,18036.78,224,Tracy Powell,Granttown,2,4406.44,"Smith, Barnes and Herman Mixer Grinder",Home & Kitchen,2026-06,8812.88
+641,2025-12-06 05:51:50.764274,Delivered,9383.15,230,Bridget Harris,Ebonyburgh,2,4406.44,"Smith, Barnes and Herman Mixer Grinder",Home & Kitchen,2025-12,8812.88
+667,2025-11-24 05:51:51.948644,Cancelled,8812.88,238,Michelle Johnson,Reedborough,2,4406.44,"Smith, Barnes and Herman Mixer Grinder",Home & Kitchen,2025-11,8812.88
+676,2026-04-02 05:51:52.395530,Delivered,134520.08,241,Anita Sullivan,Kevinview,1,4406.44,"Smith, Barnes and Herman Mixer Grinder",Home & Kitchen,2026-04,4406.44
+500,2025-09-16 05:51:43.767208,Delivered,7256.19,184,Gerald George,Richton,1,2671.57,Foster and Sons Mixer Grinder,Home & Kitchen,2025-09,2671.57
+549,2026-01-30 05:51:46.278099,Pending,12225.76,201,Ryan Russell,South Gina,2,2671.57,Foster and Sons Mixer Grinder,Home & Kitchen,2026-01,5343.14
+571,2026-07-12 05:51:47.318020,Cancelled,131945.77,207,Edwin Hoffman,West Charleshaven,1,2671.57,Foster and Sons Mixer Grinder,Home & Kitchen,2026-07,2671.57
+604,2026-07-26 05:51:49.030051,Delivered,16989.08,218,Amy King,Halltown,2,2671.57,Foster and Sons Mixer Grinder,Home & Kitchen,2026-07,5343.14
+655,2025-10-15 05:51:51.422803,Cancelled,14470.5,236,Jacob Gonzales,East Lisa,3,2671.57,Foster and Sons Mixer Grinder,Home & Kitchen,2025-10,8014.710000000001
+666,2025-11-04 05:51:51.917064,Delivered,7910.19,238,Michelle Johnson,Reedborough,1,2671.57,Foster and Sons Mixer Grinder,Home & Kitchen,2025-11,2671.57
+503,2025-10-22 05:51:43.934483,Delivered,27724.81,184,Gerald George,Richton,1,2567.45,"Pierce, Moran and Barnes Mixer Grinder",Home & Kitchen,2025-10,2567.45
+513,2026-06-26 05:51:44.580659,Pending,231017.38,188,Jeremy Taylor,Summerport,2,2567.45,"Pierce, Moran and Barnes Mixer Grinder",Home & Kitchen,2026-06,5134.9
+520,2026-02-26 05:51:44.901875,Shipped,21451.74,191,Brad Coleman,Jenniferbury,3,2567.45,"Pierce, Moran and Barnes Mixer Grinder",Home & Kitchen,2026-02,7702.349999999999
+534,2026-08-22 05:51:45.491074,Delivered,56513.5,197,Kurt Bates,Taylorbury,2,2567.45,"Pierce, Moran and Barnes Mixer Grinder",Home & Kitchen,2026-08,5134.9
+576,2025-10-18 05:51:47.558139,Cancelled,2995.17,210,Noah Barr,Dianeberg,1,2567.45,"Pierce, Moran and Barnes Mixer Grinder",Home & Kitchen,2025-10,2567.45
+600,2026-04-11 05:51:48.762092,Cancelled,228093.22,214,Tanya Edwards,East Reneeville,2,2567.45,"Pierce, Moran and Barnes Mixer Grinder",Home & Kitchen,2026-04,5134.9
+603,2026-03-24 05:51:48.972483,Delivered,21646.09,217,Lisa Beasley,Port Dean,3,2567.45,"Pierce, Moran and Barnes Mixer Grinder",Home & Kitchen,2026-03,7702.349999999999
+607,2025-11-21 05:51:49.165506,Delivered,146794.73,220,Natalie Thompson,New Ericborough,3,2567.45,"Pierce, Moran and Barnes Mixer Grinder",Home & Kitchen,2025-11,7702.349999999999
+670,2026-05-31 05:51:52.075250,Delivered,18344.59,239,Andres Shah,South Justin,3,2567.45,"Pierce, Moran and Barnes Mixer Grinder",Home & Kitchen,2026-05,7702.349999999999
+509,2026-07-06 05:51:44.278541,Delivered,46798.72,186,Isaac Moon,South Shellyville,2,3985.4,"Martin, Graham and Taylor Mixer Grinder",Home & Kitchen,2026-07,7970.8
+544,2026-04-29 05:51:46.025311,Cancelled,26380.19,200,Jeffrey Griffin,Gomezland,1,3985.4,"Martin, Graham and Taylor Mixer Grinder",Home & Kitchen,2026-04,3985.4
+551,2026-07-06 05:51:46.368622,Pending,70096.68,201,Ryan Russell,South Gina,2,3985.4,"Martin, Graham and Taylor Mixer Grinder",Home & Kitchen,2026-07,7970.8
+573,2026-02-15 05:51:47.408149,Cancelled,7511.51,208,Jacob Conner,New Davidfurt,1,3985.4,"Martin, Graham and Taylor Mixer Grinder",Home & Kitchen,2026-02,3985.4
+582,2025-11-04 05:51:47.816328,Cancelled,126980.5,212,Larry Buck,West Mckenzie,1,3985.4,"Martin, Graham and Taylor Mixer Grinder",Home & Kitchen,2025-11,3985.4
+614,2025-10-29 05:51:49.598467,Delivered,7383.07,220,Natalie Thompson,New Ericborough,1,3985.4,"Martin, Graham and Taylor Mixer Grinder",Home & Kitchen,2025-10,3985.4
+536,2026-08-15 05:51:45.608301,Delivered,8347.43,197,Kurt Bates,Taylorbury,1,3474.49,Avery-Oliver Cookware Set,Home & Kitchen,2026-08,3474.49
+540,2025-09-26 05:51:45.815844,Delivered,10423.47,198,Allen Harrington,South Robert,3,3474.49,Avery-Oliver Cookware Set,Home & Kitchen,2025-09,10423.47
+542,2026-07-18 05:51:45.907725,Delivered,134635.92,199,Lee Coleman,Wardview,1,3474.49,Avery-Oliver Cookware Set,Home & Kitchen,2026-07,3474.49
+577,2025-12-26 05:51:47.608118,Shipped,6948.98,211,Tamara Hammond,Thompsonfurt,2,3474.49,Avery-Oliver Cookware Set,Home & Kitchen,2025-12,6948.98
+523,2026-04-27 05:51:45.051268,Delivered,11588.0,193,Christopher Mcbride,New Johnathan,1,3914.48,Patterson Inc Cookware Set,Home & Kitchen,2026-04,3914.48
+563,2026-06-29 05:51:46.937925,Cancelled,10516.63,204,Rachel Johnson,East Haroldfort,2,3914.48,Patterson Inc Cookware Set,Home & Kitchen,2026-06,7828.96
+570,2026-06-21 05:51:47.260079,Cancelled,176945.7,207,Edwin Hoffman,West Charleshaven,2,3914.48,Patterson Inc Cookware Set,Home & Kitchen,2026-06,7828.96
+591,2025-11-06 05:51:48.269989,Delivered,17450.73,213,Carla James,Aguilartown,2,3914.48,Patterson Inc Cookware Set,Home & Kitchen,2025-11,7828.96
+629,2025-11-27 05:51:50.270051,Pending,15827.86,228,Douglas Forbes Jr.,Barryberg,2,3914.48,Patterson Inc Cookware Set,Home & Kitchen,2025-11,7828.96
+659,2026-05-21 05:51:51.606192,Shipped,25524.25,237,Tina Frost,Fletcherland,2,3914.48,Patterson Inc Cookware Set,Home & Kitchen,2026-05,7828.96
+672,2025-11-02 05:51:52.170439,Shipped,8798.57,240,Jeffrey King,Meganbury,1,3914.48,Patterson Inc Cookware Set,Home & Kitchen,2025-11,3914.48
+539,2026-08-22 05:51:45.759754,Pending,32271.79,198,Allen Harrington,South Robert,1,3441.31,"Hansen, Jones and Pruitt Cookware Set",Home & Kitchen,2026-08,3441.31
+549,2026-01-30 05:51:46.278099,Pending,12225.76,201,Ryan Russell,South Gina,2,3441.31,"Hansen, Jones and Pruitt Cookware Set",Home & Kitchen,2026-01,6882.62
+556,2025-09-25 05:51:46.610356,Pending,16025.16,201,Ryan Russell,South Gina,1,3441.31,"Hansen, Jones and Pruitt Cookware Set",Home & Kitchen,2025-09,3441.31
+575,2025-09-18 05:51:47.519337,Shipped,26792.15,209,Jennifer White,East Jennifer,3,3441.31,"Hansen, Jones and Pruitt Cookware Set",Home & Kitchen,2025-09,10323.93
+603,2026-03-24 05:51:48.972483,Delivered,21646.09,217,Lisa Beasley,Port Dean,2,3441.31,"Hansen, Jones and Pruitt Cookware Set",Home & Kitchen,2026-03,6882.62
+646,2026-08-29 05:51:51.002003,Delivered,17221.09,233,Jeffrey Anderson,North Rebeccaside,3,3441.31,"Hansen, Jones and Pruitt Cookware Set",Home & Kitchen,2026-08,10323.93
+653,2026-07-01 05:51:51.337524,Shipped,17158.62,235,Sarah Morrow,Warrenview,3,3441.31,"Hansen, Jones and Pruitt Cookware Set",Home & Kitchen,2026-07,10323.93
+658,2026-06-26 05:51:51.559982,Shipped,8906.21,237,Tina Frost,Fletcherland,2,3441.31,"Hansen, Jones and Pruitt Cookware Set",Home & Kitchen,2026-06,6882.62
+548,2026-06-19 05:51:46.221524,Pending,14262.79,201,Ryan Russell,South Gina,2,3278.06,Jones PLC Cookware Set,Home & Kitchen,2026-06,6556.12
+591,2025-11-06 05:51:48.269989,Delivered,17450.73,213,Carla James,Aguilartown,1,3278.06,Jones PLC Cookware Set,Home & Kitchen,2025-11,3278.06
+607,2025-11-21 05:51:49.165506,Delivered,146794.73,220,Natalie Thompson,New Ericborough,3,3278.06,Jones PLC Cookware Set,Home & Kitchen,2025-11,9834.18
+609,2026-07-05 05:51:49.276795,Cancelled,4395.77,220,Natalie Thompson,New Ericborough,1,3278.06,Jones PLC Cookware Set,Home & Kitchen,2026-07,3278.06
+610,2025-09-23 05:51:49.324775,Delivered,171324.42,220,Natalie Thompson,New Ericborough,1,3278.06,Jones PLC Cookware Set,Home & Kitchen,2025-09,3278.06
+625,2025-10-04 05:51:50.117124,Shipped,91534.87,227,Ian Saunders,New Davidbury,3,3278.06,Jones PLC Cookware Set,Home & Kitchen,2025-10,9834.18
+651,2026-06-04 05:51:51.228953,Delivered,13587.24,235,Sarah Morrow,Warrenview,1,3278.06,Jones PLC Cookware Set,Home & Kitchen,2026-06,3278.06
+504,2026-07-29 05:51:44.009375,Delivered,10936.66,184,Gerald George,Richton,2,2743.52,Lopez LLC Cookware Set,Home & Kitchen,2026-07,5487.04
+619,2026-02-05 05:51:49.841362,Delivered,134745.24,223,Chad Gibbs,East Richard,2,2743.52,Lopez LLC Cookware Set,Home & Kitchen,2026-02,5487.04
+620,2026-06-08 05:51:49.877957,Shipped,18036.78,224,Tracy Powell,Granttown,1,2743.52,Lopez LLC Cookware Set,Home & Kitchen,2026-06,2743.52
+567,2026-03-09 05:51:47.104570,Delivered,15152.54,206,Regina Martinez,Lake Henry,3,3352.16,"Sandoval, Ford and Moon Sneakers",Footwear,2026-03,10056.48
+580,2025-12-02 05:51:47.737650,Delivered,10854.6,212,Larry Buck,West Mckenzie,3,3352.16,"Sandoval, Ford and Moon Sneakers",Footwear,2025-12,10056.48
+584,2026-05-27 05:51:47.936934,Delivered,83443.44,212,Larry Buck,West Mckenzie,2,3352.16,"Sandoval, Ford and Moon Sneakers",Footwear,2026-05,6704.32
+593,2026-02-19 05:51:48.407104,Delivered,21936.96,213,Carla James,Aguilartown,3,3352.16,"Sandoval, Ford and Moon Sneakers",Footwear,2026-02,10056.48
+507,2026-01-16 05:51:44.197813,Shipped,7062.31,186,Isaac Moon,South Shellyville,1,2776.09,Thompson-Gonzales Sneakers,Footwear,2026-01,2776.09
+521,2026-08-18 05:51:44.953834,Delivered,42424.25,192,Jerry Conner,Martinside,2,2776.09,Thompson-Gonzales Sneakers,Footwear,2026-08,5552.18
+535,2026-01-05 05:51:45.540923,Delivered,12597.57,197,Kurt Bates,Taylorbury,3,2776.09,Thompson-Gonzales Sneakers,Footwear,2026-01,8328.27
+570,2026-06-21 05:51:47.260079,Cancelled,176945.7,207,Edwin Hoffman,West Charleshaven,2,2776.09,Thompson-Gonzales Sneakers,Footwear,2026-06,5552.18
+673,2026-02-27 05:51:52.223991,Delivered,2776.09,240,Jeffrey King,Meganbury,1,2776.09,Thompson-Gonzales Sneakers,Footwear,2026-02,2776.09
+674,2026-04-09 05:51:52.265057,Shipped,31734.3,240,Jeffrey King,Meganbury,3,2776.09,Thompson-Gonzales Sneakers,Footwear,2026-04,8328.27
+677,2026-07-04 05:51:52.475343,Delivered,7454.05,241,Anita Sullivan,Kevinview,1,2776.09,Thompson-Gonzales Sneakers,Footwear,2026-07,2776.09
+507,2026-01-16 05:51:44.197813,Shipped,7062.31,186,Isaac Moon,South Shellyville,2,2143.11,"Chapman, Gonzalez and Martinez Sneakers",Footwear,2026-01,4286.22
+515,2025-10-04 05:51:44.698068,Shipped,6429.33,188,Jeremy Taylor,Summerport,3,2143.11,"Chapman, Gonzalez and Martinez Sneakers",Footwear,2025-10,6429.33
+655,2025-10-15 05:51:51.422803,Cancelled,14470.5,236,Jacob Gonzales,East Lisa,1,2143.11,"Chapman, Gonzalez and Martinez Sneakers",Footwear,2025-10,2143.11
+669,2026-07-15 05:51:52.021842,Shipped,22390.99,238,Michelle Johnson,Reedborough,1,2143.11,"Chapman, Gonzalez and Martinez Sneakers",Footwear,2026-07,2143.11
+534,2026-08-22 05:51:45.491074,Delivered,56513.5,197,Kurt Bates,Taylorbury,2,3882.66,Kennedy-Rodriguez Sneakers,Footwear,2026-08,7765.32
+541,2026-07-13 05:51:45.849527,Delivered,11648.63,199,Lee Coleman,Wardview,2,3882.66,Kennedy-Rodriguez Sneakers,Footwear,2026-07,7765.32
+575,2025-09-18 05:51:47.519337,Shipped,26792.15,209,Jennifer White,East Jennifer,3,3882.66,Kennedy-Rodriguez Sneakers,Footwear,2025-09,11647.98
+586,2025-12-29 05:51:48.038756,Shipped,10587.22,212,Larry Buck,West Mckenzie,2,3882.66,Kennedy-Rodriguez Sneakers,Footwear,2025-12,7765.32
+600,2026-04-11 05:51:48.762092,Cancelled,228093.22,214,Tanya Edwards,East Reneeville,3,3882.66,Kennedy-Rodriguez Sneakers,Footwear,2026-04,11647.98
+669,2026-07-15 05:51:52.021842,Shipped,22390.99,238,Michelle Johnson,Reedborough,3,3882.66,Kennedy-Rodriguez Sneakers,Footwear,2026-07,11647.98
+674,2026-04-09 05:51:52.265057,Shipped,31734.3,240,Jeffrey King,Meganbury,3,3882.66,Kennedy-Rodriguez Sneakers,Footwear,2026-04,11647.98
+520,2026-02-26 05:51:44.901875,Shipped,21451.74,191,Brad Coleman,Jenniferbury,2,3740.82,"Vasquez, Ware and Galloway Sneakers",Footwear,2026-02,7481.64
+539,2026-08-22 05:51:45.759754,Pending,32271.79,198,Allen Harrington,South Robert,3,3740.82,"Vasquez, Ware and Galloway Sneakers",Footwear,2026-08,11222.460000000001
+596,2026-07-24 05:51:48.572977,Delivered,34059.73,213,Carla James,Aguilartown,3,3740.82,"Vasquez, Ware and Galloway Sneakers",Footwear,2026-07,11222.460000000001
+601,2026-01-13 05:51:48.831534,Shipped,47397.78,215,Amy Pennington,Angelicaborough,1,3740.82,"Vasquez, Ware and Galloway Sneakers",Footwear,2026-01,3740.82
+634,2026-06-29 05:51:50.476823,Delivered,7481.64,229,Luis Buchanan,Tammyfort,2,3740.82,"Vasquez, Ware and Galloway Sneakers",Footwear,2026-06,7481.64
+502,2026-01-10 05:51:43.871045,Delivered,31681.17,184,Gerald George,Richton,3,597.76,Miller-Duke Sandals,Footwear,2026-01,1793.28
+505,2026-07-26 05:51:44.053460,Delivered,128555.18,185,Amy Brown,Floydchester,3,597.76,Miller-Duke Sandals,Footwear,2026-07,1793.28
+546,2026-06-25 05:51:46.118280,Pending,9282.54,201,Ryan Russell,South Gina,2,597.76,Miller-Duke Sandals,Footwear,2026-06,1195.52
+551,2026-07-06 05:51:46.368622,Pending,70096.68,201,Ryan Russell,South Gina,2,597.76,Miller-Duke Sandals,Footwear,2026-07,1195.52
+560,2026-03-16 05:51:46.772183,Cancelled,8588.32,203,Jordan White MD,Shannonfort,2,597.76,Miller-Duke Sandals,Footwear,2026-03,1195.52
+579,2026-06-12 05:51:47.690029,Delivered,11565.06,212,Larry Buck,West Mckenzie,1,597.76,Miller-Duke Sandals,Footwear,2026-06,597.76
+612,2026-04-16 05:51:49.468898,Delivered,132377.13,220,Natalie Thompson,New Ericborough,1,597.76,Miller-Duke Sandals,Footwear,2026-04,597.76
+646,2026-08-29 05:51:51.002003,Delivered,17221.09,233,Jeffrey Anderson,North Rebeccaside,2,597.76,Miller-Duke Sandals,Footwear,2026-08,1195.52
+660,2025-11-22 05:51:51.665581,Shipped,10327.34,237,Tina Frost,Fletcherland,2,597.76,Miller-Duke Sandals,Footwear,2025-11,1195.52
+670,2026-05-31 05:51:52.075250,Delivered,18344.59,239,Andres Shah,South Justin,3,597.76,Miller-Duke Sandals,Footwear,2026-05,1793.28
+506,2026-08-08 05:51:44.133287,Delivered,8244.5,185,Amy Brown,Floydchester,2,914.07,"Burns, Young and Cox Sandals",Footwear,2026-08,1828.14
+519,2026-09-01 05:51:44.854134,Delivered,2708.94,190,Katherine Romero,Lake Nicole,1,914.07,"Burns, Young and Cox Sandals",Footwear,2026-09,914.07
+528,2026-02-02 05:51:45.247927,Cancelled,5152.33,194,Phyllis Dixon,East Virginia,3,914.07,"Burns, Young and Cox Sandals",Footwear,2026-02,2742.21
+548,2026-06-19 05:51:46.221524,Pending,14262.79,201,Ryan Russell,South Gina,1,914.07,"Burns, Young and Cox Sandals",Footwear,2026-06,914.07
+582,2025-11-04 05:51:47.816328,Cancelled,126980.5,212,Larry Buck,West Mckenzie,3,914.07,"Burns, Young and Cox Sandals",Footwear,2025-11,2742.21
+596,2026-07-24 05:51:48.572977,Delivered,34059.73,213,Carla James,Aguilartown,3,914.07,"Burns, Young and Cox Sandals",Footwear,2026-07,2742.21
+611,2026-06-12 05:51:49.388865,Delivered,6228.53,220,Natalie Thompson,New Ericborough,2,914.07,"Burns, Young and Cox Sandals",Footwear,2026-06,1828.14
+615,2026-01-01 05:51:49.673035,Delivered,2742.21,221,Aaron Davis,Guerreroside,3,914.07,"Burns, Young and Cox Sandals",Footwear,2026-01,2742.21
+648,2025-12-02 05:51:51.098992,Shipped,2742.21,233,Jeffrey Anderson,North Rebeccaside,3,914.07,"Burns, Young and Cox Sandals",Footwear,2025-12,2742.21
+654,2025-11-23 05:51:51.372339,Delivered,4394.1,236,Jacob Gonzales,East Lisa,3,914.07,"Burns, Young and Cox Sandals",Footwear,2025-11,2742.21
+675,2026-08-04 05:51:52.339066,Pending,7787.28,240,Jeffrey King,Meganbury,3,914.07,"Burns, Young and Cox Sandals",Footwear,2026-08,2742.21
+514,2026-01-01 05:51:44.640752,Pending,7167.6,188,Jeremy Taylor,Summerport,2,926.59,"Foster, Underwood and Martinez Sandals",Footwear,2026-01,1853.18
+543,2026-02-09 05:51:45.958509,Cancelled,130645.41,199,Lee Coleman,Wardview,2,926.59,"Foster, Underwood and Martinez Sandals",Footwear,2026-02,1853.18
+573,2026-02-15 05:51:47.408149,Cancelled,7511.51,208,Jacob Conner,New Davidfurt,1,926.59,"Foster, Underwood and Martinez Sandals",Footwear,2026-02,926.59
+579,2026-06-12 05:51:47.690029,Delivered,11565.06,212,Larry Buck,West Mckenzie,1,926.59,"Foster, Underwood and Martinez Sandals",Footwear,2026-06,926.59
+598,2025-12-23 05:51:48.682078,Pending,111542.8,214,Tanya Edwards,East Reneeville,1,926.59,"Foster, Underwood and Martinez Sandals",Footwear,2025-12,926.59
+614,2025-10-29 05:51:49.598467,Delivered,7383.07,220,Natalie Thompson,New Ericborough,2,926.59,"Foster, Underwood and Martinez Sandals",Footwear,2025-10,1853.18
+652,2025-10-11 05:51:51.289239,Delivered,1853.18,235,Sarah Morrow,Warrenview,2,926.59,"Foster, Underwood and Martinez Sandals",Footwear,2025-10,1853.18
+656,2025-09-29 05:51:51.479375,Delivered,12365.28,236,Jacob Gonzales,East Lisa,3,926.59,"Foster, Underwood and Martinez Sandals",Footwear,2025-09,2779.77
+671,2026-02-19 05:51:52.123793,Delivered,29305.71,240,Jeffrey King,Meganbury,3,926.59,"Foster, Underwood and Martinez Sandals",Footwear,2026-02,2779.77
+509,2026-07-06 05:51:44.278541,Delivered,46798.72,186,Isaac Moon,South Shellyville,3,480.34,"Williams, Christensen and Bailey Sandals",Footwear,2026-07,1441.02
+533,2026-06-01 05:51:45.448903,Delivered,122341.06,196,Deborah White,Rachelburgh,1,480.34,"Williams, Christensen and Bailey Sandals",Footwear,2026-06,480.34
+573,2026-02-15 05:51:47.408149,Cancelled,7511.51,208,Jacob Conner,New Davidfurt,3,480.34,"Williams, Christensen and Bailey Sandals",Footwear,2026-02,1441.02
+579,2026-06-12 05:51:47.690029,Delivered,11565.06,212,Larry Buck,West Mckenzie,1,480.34,"Williams, Christensen and Bailey Sandals",Footwear,2026-06,480.34
+594,2025-12-12 05:51:48.470859,Delivered,480.34,213,Carla James,Aguilartown,1,480.34,"Williams, Christensen and Bailey Sandals",Footwear,2025-12,480.34
+612,2026-04-16 05:51:49.468898,Delivered,132377.13,220,Natalie Thompson,New Ericborough,2,480.34,"Williams, Christensen and Bailey Sandals",Footwear,2026-04,960.68
+638,2026-03-01 05:51:50.636682,Pending,1934.7,230,Bridget Harris,Ebonyburgh,1,480.34,"Williams, Christensen and Bailey Sandals",Footwear,2026-03,480.34
+541,2026-07-13 05:51:45.849527,Delivered,11648.63,199,Lee Coleman,Wardview,1,1158.5,Kemp Group Sandals,Footwear,2026-07,1158.5
+546,2026-06-25 05:51:46.118280,Pending,9282.54,201,Ryan Russell,South Gina,1,1158.5,Kemp Group Sandals,Footwear,2026-06,1158.5
+568,2026-07-19 05:51:47.141371,Pending,9501.61,207,Edwin Hoffman,West Charleshaven,1,1158.5,Kemp Group Sandals,Footwear,2026-07,1158.5
+573,2026-02-15 05:51:47.408149,Cancelled,7511.51,208,Jacob Conner,New Davidfurt,1,1158.5,Kemp Group Sandals,Footwear,2026-02,1158.5
+595,2026-05-20 05:51:48.519206,Delivered,10650.94,213,Carla James,Aguilartown,2,1158.5,Kemp Group Sandals,Footwear,2026-05,2317.0
+602,2026-06-01 05:51:48.920740,Shipped,7583.43,216,David Hicks,New Brianberg,2,1158.5,Kemp Group Sandals,Footwear,2026-06,2317.0
+659,2026-05-21 05:51:51.606192,Shipped,25524.25,237,Tina Frost,Fletcherland,3,1158.5,Kemp Group Sandals,Footwear,2026-05,3475.5
+500,2025-09-16 05:51:43.767208,Delivered,7256.19,184,Gerald George,Richton,1,867.29,Hall-Hickman Face Cream,Beauty,2025-09,867.29
+552,2025-10-27 05:51:46.432110,Delivered,2022.19,201,Ryan Russell,South Gina,1,867.29,Hall-Hickman Face Cream,Beauty,2025-10,867.29
+632,2026-08-11 05:51:50.397778,Delivered,42189.7,228,Douglas Forbes Jr.,Barryberg,2,867.29,Hall-Hickman Face Cream,Beauty,2026-08,1734.58
+655,2025-10-15 05:51:51.422803,Cancelled,14470.5,236,Jacob Gonzales,East Lisa,3,867.29,Hall-Hickman Face Cream,Beauty,2025-10,2601.87
+502,2026-01-10 05:51:43.871045,Delivered,31681.17,184,Gerald George,Richton,1,447.33,Johnson-Dominguez Face Cream,Beauty,2026-01,447.33
+512,2026-06-18 05:51:44.532947,Cancelled,2562.75,188,Jeremy Taylor,Summerport,2,447.33,Johnson-Dominguez Face Cream,Beauty,2026-06,894.66
+542,2026-07-18 05:51:45.907725,Delivered,134635.92,199,Lee Coleman,Wardview,3,447.33,Johnson-Dominguez Face Cream,Beauty,2026-07,1341.99
+553,2026-08-17 05:51:46.482682,Cancelled,194781.96,201,Ryan Russell,South Gina,2,447.33,Johnson-Dominguez Face Cream,Beauty,2026-08,894.66
+568,2026-07-19 05:51:47.141371,Pending,9501.61,207,Edwin Hoffman,West Charleshaven,2,447.33,Johnson-Dominguez Face Cream,Beauty,2026-07,894.66
+649,2026-01-29 05:51:51.144544,Delivered,447.33,233,Jeffrey Anderson,North Rebeccaside,1,447.33,Johnson-Dominguez Face Cream,Beauty,2026-01,447.33
+677,2026-07-04 05:51:52.475343,Delivered,7454.05,241,Anita Sullivan,Kevinview,1,447.33,Johnson-Dominguez Face Cream,Beauty,2026-07,447.33
+511,2025-10-14 05:51:44.501115,Shipped,2490.21,188,Jeremy Taylor,Summerport,3,830.07,Harris-Stewart Face Cream,Beauty,2025-10,2490.21
+529,2026-07-10 05:51:45.291547,Shipped,16094.15,194,Phyllis Dixon,East Virginia,3,830.07,Harris-Stewart Face Cream,Beauty,2026-07,2490.21
+583,2026-02-17 05:51:47.885115,Delivered,1565.65,212,Larry Buck,West Mckenzie,1,830.07,Harris-Stewart Face Cream,Beauty,2026-02,830.07
+604,2026-07-26 05:51:49.030051,Delivered,16989.08,218,Amy King,Halltown,3,830.07,Harris-Stewart Face Cream,Beauty,2026-07,2490.21
+611,2026-06-12 05:51:49.388865,Delivered,6228.53,220,Natalie Thompson,New Ericborough,3,830.07,Harris-Stewart Face Cream,Beauty,2026-06,2490.21
+620,2026-06-08 05:51:49.877957,Shipped,18036.78,224,Tracy Powell,Granttown,2,830.07,Harris-Stewart Face Cream,Beauty,2026-06,1660.14
+633,2025-12-09 05:51:50.444984,Delivered,2490.21,228,Douglas Forbes Jr.,Barryberg,3,830.07,Harris-Stewart Face Cream,Beauty,2025-12,2490.21
+657,2026-07-30 05:51:51.526459,Pending,3841.68,237,Tina Frost,Fletcherland,2,830.07,Harris-Stewart Face Cream,Beauty,2026-07,1660.14
+659,2026-05-21 05:51:51.606192,Shipped,25524.25,237,Tina Frost,Fletcherland,3,830.07,Harris-Stewart Face Cream,Beauty,2026-05,2490.21
+499,2026-01-18 05:51:43.640825,Shipped,12898.95,183,Shane Calderon,Patriciafort,3,908.33,Johnson-Velez Face Cream,Beauty,2026-01,2724.9900000000002
+569,2026-07-20 05:51:47.199577,Delivered,11750.21,207,Edwin Hoffman,West Charleshaven,2,908.33,Johnson-Velez Face Cream,Beauty,2026-07,1816.66
+572,2025-09-28 05:51:47.364502,Pending,192566.62,207,Edwin Hoffman,West Charleshaven,2,908.33,Johnson-Velez Face Cream,Beauty,2025-09,1816.66
+630,2026-08-26 05:51:50.320678,Pending,2934.37,228,Douglas Forbes Jr.,Barryberg,2,908.33,Johnson-Velez Face Cream,Beauty,2026-08,1816.66
+672,2025-11-02 05:51:52.170439,Shipped,8798.57,240,Jeffrey King,Meganbury,3,908.33,Johnson-Velez Face Cream,Beauty,2025-11,2724.9900000000002
+505,2026-07-26 05:51:44.053460,Delivered,128555.18,185,Amy Brown,Floydchester,2,727.18,Boone-Miller Face Cream,Beauty,2026-07,1454.36
+525,2026-09-02 05:51:45.127387,Shipped,11580.08,193,Christopher Mcbride,New Johnathan,2,727.18,Boone-Miller Face Cream,Beauty,2026-09,1454.36
+552,2025-10-27 05:51:46.432110,Delivered,2022.19,201,Ryan Russell,South Gina,1,727.18,Boone-Miller Face Cream,Beauty,2025-10,727.18
+561,2025-10-03 05:51:46.827188,Pending,23881.83,203,Jordan White MD,Shannonfort,1,727.18,Boone-Miller Face Cream,Beauty,2025-10,727.18
+638,2026-03-01 05:51:50.636682,Pending,1934.7,230,Bridget Harris,Ebonyburgh,2,727.18,Boone-Miller Face Cream,Beauty,2026-03,1454.36
+647,2025-10-28 05:51:51.059012,Delivered,184245.44,233,Jeffrey Anderson,North Rebeccaside,2,727.18,Boone-Miller Face Cream,Beauty,2025-10,1454.36
+650,2026-08-24 05:51:51.176577,Delivered,13842.38,234,Heather Rodriguez,New Jennifertown,3,727.18,Boone-Miller Face Cream,Beauty,2026-08,2181.54
+657,2026-07-30 05:51:51.526459,Pending,3841.68,237,Tina Frost,Fletcherland,3,727.18,Boone-Miller Face Cream,Beauty,2026-07,2181.54
+596,2026-07-24 05:51:48.572977,Delivered,34059.73,213,Carla James,Aguilartown,2,2189.6,Williamson-Warren Perfume,Beauty,2026-07,4379.2
+603,2026-03-24 05:51:48.972483,Delivered,21646.09,217,Lisa Beasley,Port Dean,1,2189.6,Williamson-Warren Perfume,Beauty,2026-03,2189.6
+629,2025-11-27 05:51:50.270051,Pending,15827.86,228,Douglas Forbes Jr.,Barryberg,3,2189.6,Williamson-Warren Perfume,Beauty,2025-11,6568.799999999999
+639,2026-08-24 05:51:50.668320,Delivered,2189.6,230,Bridget Harris,Ebonyburgh,1,2189.6,Williamson-Warren Perfume,Beauty,2026-08,2189.6
+645,2025-12-03 05:51:50.970173,Delivered,6568.8,233,Jeffrey Anderson,North Rebeccaside,3,2189.6,Williamson-Warren Perfume,Beauty,2025-12,6568.799999999999
+522,2025-12-13 05:51:44.994036,Cancelled,19380.3,193,Christopher Mcbride,New Johnathan,2,2242.43,Oconnor Inc Perfume,Beauty,2025-12,4484.86
+530,2025-11-17 05:51:45.338355,Delivered,8198.45,195,Raymond Ramos,West Briannaberg,3,2242.43,Oconnor Inc Perfume,Beauty,2025-11,6727.289999999999
+538,2026-01-25 05:51:45.709199,Delivered,9939.19,197,Kurt Bates,Taylorbury,3,2242.43,Oconnor Inc Perfume,Beauty,2026-01,6727.289999999999
+592,2026-09-03 05:51:48.327584,Shipped,12821.53,213,Carla James,Aguilartown,1,2242.43,Oconnor Inc Perfume,Beauty,2026-09,2242.43
+642,2026-01-13 05:51:50.822007,Pending,73895.31,231,Ryan Harris,West David,3,2242.43,Oconnor Inc Perfume,Beauty,2026-01,6727.289999999999
+564,2026-05-15 05:51:46.978671,Pending,52286.16,204,Rachel Johnson,East Haroldfort,3,2435.76,Lewis-Franklin Perfume,Beauty,2026-05,7307.280000000001
+590,2025-09-22 05:51:48.217236,Delivered,7307.28,213,Carla James,Aguilartown,3,2435.76,Lewis-Franklin Perfume,Beauty,2025-09,7307.280000000001
+603,2026-03-24 05:51:48.972483,Delivered,21646.09,217,Lisa Beasley,Port Dean,2,2435.76,Lewis-Franklin Perfume,Beauty,2026-03,4871.52
+656,2025-09-29 05:51:51.479375,Delivered,12365.28,236,Jacob Gonzales,East Lisa,3,2435.76,Lewis-Franklin Perfume,Beauty,2025-09,7307.280000000001
+677,2026-07-04 05:51:52.475343,Delivered,7454.05,241,Anita Sullivan,Kevinview,1,2435.76,Lewis-Franklin Perfume,Beauty,2026-07,2435.76
+569,2026-07-20 05:51:47.199577,Delivered,11750.21,207,Edwin Hoffman,West Charleshaven,2,2919.66,Le-Brown Perfume,Beauty,2026-07,5839.32
+530,2025-11-17 05:51:45.338355,Delivered,8198.45,195,Raymond Ramos,West Briannaberg,2,735.58,Schmidt-Walker Perfume,Beauty,2025-11,1471.16
+537,2026-08-24 05:51:45.657558,Delivered,151376.57,197,Kurt Bates,Taylorbury,1,735.58,Schmidt-Walker Perfume,Beauty,2026-08,735.58
+583,2026-02-17 05:51:47.885115,Delivered,1565.65,212,Larry Buck,West Mckenzie,1,735.58,Schmidt-Walker Perfume,Beauty,2026-02,735.58
+665,2026-03-28 05:51:51.885156,Delivered,735.58,238,Michelle Johnson,Reedborough,1,735.58,Schmidt-Walker Perfume,Beauty,2026-03,735.58
