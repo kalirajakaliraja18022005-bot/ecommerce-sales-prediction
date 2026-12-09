@@ -8,3 +8,4 @@ certifi
 google-generativeai
 gunicorn
 whitenoise
+pillow
