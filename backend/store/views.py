@@ -110,7 +110,7 @@ RULES:
 }}"""
 
     try:
-        model = genai.GenerativeModel('gemini-2.5-flash')
+        model = genai.GenerativeModel('gemini-3.5-flash-lite')
         response = model.generate_content(prompt)
         text = response.text.strip().replace('```json', '').replace('```', '').strip()
 
@@ -301,7 +301,7 @@ def admin_chatbot(request):
 
     # --- 5. GENERAL EXECUTIVE AI TELEMETRY CONVERSATION via Gemini ---
     try:
-        model = genai.GenerativeModel('gemini-2.5-flash')
+        model = genai.GenerativeModel('gemini-3.5-flash-lite')
         prompt = f"""You are the SHOP.IO Admin Autonomous Controller.
 The admin asked: "{user_message}"
 Provide a sharp, authoritative, professional English response."""
@@ -377,7 +377,7 @@ Respond ONLY with this exact JSON schema, without markdown formatting or backtic
     "matched_ids": [integer IDs of matched catalog items]
 }}"""
 
-        model = genai.GenerativeModel('gemini-2.5-flash')
+        model = genai.GenerativeModel('gemini-3.5-flash-lite')
         response = model.generate_content([prompt, img])
         text = response.text.strip().replace('```json', '').replace('```', '').strip()
 
@@ -433,7 +433,7 @@ RULES:
     "final_offer_price": number
 }}"""
 
-        model = genai.GenerativeModel('gemini-2.5-flash')
+        model = genai.GenerativeModel('gemini-3.5-flash-lite')
         response = model.generate_content(prompt)
         text = response.text.strip().replace('```json', '').replace('```', '').strip()
 
@@ -484,7 +484,7 @@ Return ONLY valid JSON matching this exact structure without markdown or backtic
     "cons": ["Identified operational caveat 1", "Identified operational caveat 2"]
 }}"""
 
-        model = genai.GenerativeModel('gemini-2.5-flash')
+        model = genai.GenerativeModel('gemini-3.5-flash-lite')
         response = model.generate_content(prompt)
         text = response.text.strip().replace('```json', '').replace('```', '').strip()
 
