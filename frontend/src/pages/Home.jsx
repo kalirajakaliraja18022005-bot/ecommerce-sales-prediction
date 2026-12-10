@@ -3,6 +3,7 @@ import axios from 'axios'
 import { useCart } from '../CartContext'
 import { useWishlist } from '../WishlistContext'
 import { useNavigate } from 'react-router-dom'
+import { optimizeImage } from '../imageUtils'
 
 // Enterprise Natural Language Voice & Query Parser
 function parseVoiceQuery(queryText) {
@@ -365,11 +366,11 @@ export default function Home() {
               <div>
                 <div className="relative aspect-square rounded-xl overflow-hidden bg-slate-950 mb-3">
                   <img
-                    src={product.image_url}
+                    src={optimizeImage(product.image_url)}
                     alt={product.name}
-                    className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                    loading="lazy"
+                    className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
                   />
-                  
                   {product.stock <= 5 && product.stock > 0 && (
                     <span className="absolute bottom-2 left-2 px-2 py-0.5 rounded bg-rose-500 text-white text-[10px] font-bold shadow-lg animate-pulse font-mono">
                       Only {product.stock} units remaining

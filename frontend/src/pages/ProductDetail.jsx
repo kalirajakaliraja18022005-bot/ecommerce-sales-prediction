@@ -2,6 +2,7 @@ import { useState, useEffect, useRef } from 'react'
 import { useParams, useNavigate } from 'react-router-dom'
 import axios from 'axios'
 import { useCart } from '../CartContext'
+import { optimizeImage } from '../imageUtils'
 
 function resolveProductImage(name, backendImg) {
   const str = (name || '').toLowerCase()
@@ -195,7 +196,7 @@ export default function ProductDetail() {
   if (loading) return <div className="p-16 text-center text-slate-400 font-mono text-xs">Loading product telemetry...</div>
   if (!product) return <div className="p-16 text-center text-rose-400 font-mono text-xs">Item unavailable in catalog.</div>
 
-  const displayImage = resolveProductImage(product.name, product.image_url)
+  const displayImage = optimizeImage(resolveProductImage(product.name, product.image_url), 900)
   const bundleAddon = getBundleAddon(product)
   const currentMainPrice = Number(discountApplied || product.price)
   const totalBundlePrice = (currentMainPrice + Number(bundleAddon.price)).toFixed(2)
